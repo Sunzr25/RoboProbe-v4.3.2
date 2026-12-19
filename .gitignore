@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+tests/run_*/
+tests/tmp/
+.env
+.env.*
